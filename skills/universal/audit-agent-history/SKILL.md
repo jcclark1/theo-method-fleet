@@ -1,6 +1,10 @@
 ---
 name: audit-agent-history
 description: Use when the user asks to audit agent history or past sessions, find recurring agent mistakes, or work out which instruction or skill to add based on what agents actually got wrong.
+metadata:
+  harness: [claude, codex]
+  platform: [darwin, linux]
+  scope: fleet
 ---
 
 # Audit agent history for failure modes

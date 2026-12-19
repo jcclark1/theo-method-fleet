@@ -6,16 +6,21 @@ Pruned private fork of [BeLazy167/theo-method-fleet](https://github.com/BeLazy16
 
 | Path | What it is |
 |---|---|
-| `skills/audit-agent-history/` | Skill: audit past session transcripts for recurring failure modes, then fix the instruction that would have prevented them. Adapted from upstream `scratch-log-audit/`. |
+| `boxes/machines.json` | Fleet inventory: the boxes, roles, platforms, harnesses. Source of truth for the skills below. |
+| `HOW_TO_SET_UP_A_BOX.md` | Runbook for provisioning or repairing a box. |
+| `skills/command-center/` | Leader-only skills: `ccusage-fleet`, `provision-box`. |
+| `skills/universal/audit-agent-history/` | Skill: audit past session transcripts for recurring failure modes. Adapted from upstream `scratch-log-audit/`. |
 | `corefiles/AGENTS.md` | Candidate global rules. Not applied automatically. |
 | `examples/project-agents-md/` | Template for a project-level `AGENTS.md`. |
-| `AGENTS.md` | Rules for writing skill descriptions and global files, including lessons from upstream's description-trigger tests. |
+| `AGENTS.md` | Rules for writing skill descriptions and global files. |
+
+Skills and global instructions are distributed by the parent `admin` repo (`scripts/install.sh`), not by this repo. Upstream's render/rsync pipeline was removed because `rsync --delete` into a skills directory conflicts with symlinked skills from several sources.
 
 ## What was removed, and why
 
 - `babysit-pr`, `file-pr`: approximations of Theo's real skills, which live in [t3dotgg/tstack](https://github.com/t3dotgg/tstack).
-- `file-upload`, `postplan-read`, `html-communication`: depend on Theo's file host and the PostPlan service.
-- `ccusage-fleet`, `provision-box`, `boxes/`, `HOW_TO_SET_UP_A_BOX.md`, `bin/`, `snapshots/`, `services/`: a multi-machine rsync pipeline built around an example fleet. Superseded by the install script in the parent repo.
+- `file-upload`, `postplan-read`, `html-communication`, `services/`: depend on Theo's file host and the PostPlan service.
+- `bin/render`, `bin/install-local`, `snapshots/`: the rsync pipeline, replaced by `admin/scripts/install.sh`.
 - `tests/`, `bin/test-descriptions`: prompts specific to the removed skills. Lessons kept in `AGENTS.md`.
 
-Anything removed can be recovered from history before the pruning commit.
+Anything removed can be recovered from history before commit `3c75e64`.

@@ -1,0 +1,12 @@
+{
+  "$comment": "Source of truth for provision-box and ccusage-fleet. Hosts are tailnet (MagicDNS) names. Roles, harnesses and SSH users marked TODO are guesses to confirm.",
+  "machines": [
+    { "name": "codr1", "host": "codr1", "role": "leader", "platform": "linux", "harnesses": ["claude"], "connection": ["local", "tailscale"], "notes": "Proxmox host (pve kernel). Only box that runs ccusage-fleet and provision-box. TODO: confirm leader and that Codex is not installed." },
+    { "name": "sia", "host": "sia", "role": "dev", "platform": "linux", "harnesses": ["claude"], "connection": ["tailscale", "ssh"], "notes": "TODO: confirm role, harnesses, SSH user." },
+    { "name": "workr1", "host": "workr1", "role": "dev", "platform": "linux", "harnesses": ["claude"], "connection": ["tailscale", "ssh"], "notes": "TODO: confirm role, harnesses, SSH user." },
+    { "name": "riventop", "host": "riventop", "role": "dev", "platform": "linux", "harnesses": ["claude"], "connection": ["tailscale", "ssh"], "notes": "Laptop, often offline. TODO: confirm role, harnesses." },
+    { "name": "homr", "host": "homr", "role": "dev", "platform": "linux", "harnesses": ["claude"], "connection": ["tailscale", "ssh"], "notes": "TODO: confirm role, harnesses." },
+    { "name": "jeremys-mac-mini", "host": "jeremys-mac-mini", "role": "dev", "platform": "darwin", "harnesses": ["claude"], "connection": ["tailscale", "ssh"], "notes": "TODO: confirm role, harnesses." },
+    { "name": "clarkbook", "host": "clarkbook", "role": "dev", "platform": "windows", "harnesses": ["claude"], "connection": ["tailscale"], "notes": "Windows. scripts/install.sh is bash and needs WSL or Git Bash; not provisioned by provision-box until that is decided. Often offline." }
+  ]
+}

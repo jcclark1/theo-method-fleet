@@ -4,7 +4,8 @@ Reference patterns for writing agent instructions and skills. Markdown only, no 
 
 - `corefiles/AGENTS.md` — candidate global rules (not applied automatically).
 - `examples/project-agents-md/` — template for a project-level `AGENTS.md`.
-- `skills/audit-agent-history/` — installable skill that audits past transcripts for recurring failures.
+- `skills/universal/audit-agent-history/` — installable skill that audits past transcripts for recurring failures.
+- `boxes/machines.json`, `HOW_TO_SET_UP_A_BOX.md`, `skills/command-center/` — the fleet inventory, runbook and leader-only skills. Keep the inventory true; `ccusage-fleet` and `provision-box` read it.
 
 ## Rules for editing skills
 
