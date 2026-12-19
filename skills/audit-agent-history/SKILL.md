@@ -1,7 +1,7 @@
-# Scratch log audit
-
-This is working material for auditing real agent transcripts before changing
-global instructions. It is deliberately not a globally installed skill.
+---
+name: audit-agent-history
+description: Use when the user asks to audit agent history or past sessions, find recurring agent mistakes, or work out which instruction or skill to add based on what agents actually got wrong.
+---
 
 # Audit agent history for failure modes
 
@@ -55,7 +55,7 @@ Bad and good examples steer models better than prose. Pull the examples from the
 
 ## Recording the audit
 
-Write the report to a file and keep it. The value is the trend: a failure that appears in three consecutive audits is a rule you are missing, while one that appears once and never again was a bad session, not a bad instruction.
+Write the report to a file in the current project and keep it. The value is the trend: a failure that appears in three consecutive audits is a rule you are missing, while one that appears once and never again was a bad session, not a bad instruction.
 
 Always record which machines and which date range the audit covered. Rates are meaningless without the denominator, and the next audit needs to compare like with like.
 

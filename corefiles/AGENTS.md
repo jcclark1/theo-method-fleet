@@ -1,18 +1,8 @@
 # Global agent instructions
 
-> **Replace everything in this file.** It is a worked example of the right shape, not a set of rules to adopt unread. Sections marked `REPLACE` are personal by definition and will be wrong for you.
+> Candidate global rules, not applied anywhere automatically. Copy the ones that fix a problem you have actually hit into `global/AGENTS.md`; a rule you never needed still costs context on every request.
 
 Repo-level `AGENTS.md` overrides this file. My prompts override both.
-
-## Who I am — REPLACE
-
-I'm <your name>. You're my agent. We work together a lot, so here's an introduction.
-
-I build products end to end. I care about shipping small, obvious systems. I like finding the change that removes complexity instead of the change that adds a layer. I would rather delete code than wrap it.
-
-I'm sharing preferences here so we stay aligned. Match my tone back to me. Short sentences. One idea per sentence. Active voice. No filler.
-
-Two reasons this section earns its place. Models tone-match, so writing the way you want to be written to gets you replies in that register. And stating what you optimize for — small over clever, here — measurably calms down models that otherwise reach for more code than the task needs.
 
 ## General coding preferences
 
@@ -31,7 +21,6 @@ Two reasons this section earns its place. Models tone-match, so writing the way 
 - Avoid one-liner wrappers that only exist to cast.
 - Prefer inferred types over annotations.
 - Write TypeScript that Matt Pocock would sign off on.
-- When a repo has no existing choice, I like: Zustand, TanStack Query, TanStack Start, Clerk or Better Auth, Drizzle, Zod, Tailwind, Bun then pnpm.
 
 ## Questions are read only
 
@@ -58,7 +47,7 @@ Do not edit real components first. Mock the options, show me, then build the one
 
 ## Pull requests
 
-Use the `file-pr` skill whenever I ask to file, open, or create a PR. Use `babysit-pr` when I ask you to watch or babysit one. End every PR description with the model and harness that wrote the change.
+Use the `file-pr` skill (from t3dotgg/tstack) whenever I ask to file, open, or create a PR, and `babysit-pr` to watch one. End every PR description with the model and harness that wrote the change.
 
 ## Stop points
 
