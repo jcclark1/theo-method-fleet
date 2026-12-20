@@ -1,6 +1,6 @@
-# theo-method-fleet (private fork)
+# theo-method-fleet (pruned derivative)
 
-Pruned private fork of [BeLazy167/theo-method-fleet](https://github.com/BeLazy167/theo-method-fleet) at `19117b8`. That repo is an unofficial reconstruction of the agent setup Theo Browne shows in [this video](https://youtu.be/e1snsuY4lTI). Not affiliated with Theo, T3 or the upstream author. The upstream repo has no license file; this fork is private and its full git history is kept for attribution. The `upstream` remote is still configured.
+Pruned derivative of [BeLazy167/theo-method-fleet](https://github.com/BeLazy167/theo-method-fleet) at `19117b8`. That repo is an unofficial reconstruction of the agent setup Theo Browne shows in [this video](https://youtu.be/e1snsuY4lTI). Not affiliated with Theo, T3 or the upstream author. The upstream repo has no license file, so this is shared on the same basis as upstream is: public on GitHub, with its full git history kept for attribution. If the upstream author objects, it will be taken down. The `upstream` remote is still configured.
 
 ## What is here
 
